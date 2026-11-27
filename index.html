@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Legends on Tour</title>
+<style>
+  :root { --orange: #FF7300; --grey: #CDCDCD; --dark-grey: #656565; --anthrazite: #2D2D2D; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: #000; color: #fff; font: 400 16px/28px "Cheil Roman", Inter, system-ui, sans-serif; min-height: 100vh; display: flex; flex-direction: column; }
+  main { flex: 1; width: 100%; max-width: 1200px; margin: 0 auto; padding: 56px 40px; }
+  .eyebrow { font: 700 13px/20px inherit; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--grey); }
+  h1 { font-size: 64px; line-height: 1.1; font-weight: 800; letter-spacing: -.02em; margin: 12px 0 32px; }
+  h1 span { color: var(--orange); }
+  video { width: 100%; aspect-ratio: 1284/724; background: var(--anthrazite); display: block; }
+  footer { max-width: 1200px; width: 100%; margin: 0 auto; padding: 24px 40px 40px; font-size: 12px; line-height: 20px; color: var(--dark-grey); }
+  @media (max-width: 768px) {
+    main { padding: 32px 16px; }
+    h1 { font-size: 40px; }
+    footer { padding: 24px 16px 32px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <p class="eyebrow">Marshall Swift · Loud is coming home · Effekt 02</p>
+  <h1>Legends on Tour<span>.</span></h1>
+  <video src="legends-on-tour.mp4" poster="poster.jpg" controls autoplay muted loop playsinline preload="metadata"></video>
+</main>
+<footer>Cheil Germany · Konzeptentwurf</footer>
+</body>
+</html>
