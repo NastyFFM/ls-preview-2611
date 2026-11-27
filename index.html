@@ -40,6 +40,8 @@
   const track = document.getElementById('track'), btn = document.getElementById('sound');
   const show = () => { const on = !track.paused; btn.textContent = on ? '🔇 Sound aus' : '🔊 Sound an'; btn.setAttribute('aria-pressed', on); };
   const start = () => track.play().catch(() => {});
+  // Manche Browser (Safari) ignorieren loop bei MP3: am Ende selbst neu starten.
+  track.addEventListener('ended', () => { track.currentTime = 0; start(); });
   track.addEventListener('play', show); track.addEventListener('pause', show);
   btn.addEventListener('click', () => track.paused ? start() : track.pause());
   const first = (e) => { if (e.target !== btn) start(); removeEventListener('pointerdown', first); removeEventListener('keydown', first); };
